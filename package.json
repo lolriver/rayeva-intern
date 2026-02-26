@@ -1,0 +1,27 @@
+{
+  "name": "rayeva-ai-modules",
+  "version": "1.0.0",
+  "description": "AI-powered modules for Rayeva - Sustainable Commerce Platform",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test:module1": "ts-node src/tests/testModule1.ts",
+    "test:module2": "ts-node src/tests/testModule2.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.6.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "openai": "^4.29.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.25",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.2"
+  }
+}
